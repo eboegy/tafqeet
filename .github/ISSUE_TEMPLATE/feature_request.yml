@@ -1,0 +1,25 @@
+name: Feature request
+description: A currency, a wording, or an option you need
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the document or system you are building.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Number wording
+        - Currency noun forms
+        - Digits
+        - Documentation
+        - Other

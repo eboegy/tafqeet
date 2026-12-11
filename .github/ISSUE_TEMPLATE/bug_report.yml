@@ -1,0 +1,37 @@
+name: Bug report
+description: A wrong word, a crash, or an amount that does not read correctly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report this. A wrong amount in a contract matters, so please be precise.
+  - type: input
+    id: input
+    attributes:
+      label: The amount or number you passed
+      placeholder: "1234.56"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      placeholder: فقط ألف ومائتان وأربعة وثلاثون جنيهًا وستة وخمسون قرشًا لا غير
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What you got
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: tafqeet version
+      placeholder: "0.1.0"
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.12"
