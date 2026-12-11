@@ -7,7 +7,7 @@ name = "tafqeet"
 version = "0.1.0"
 description = "Arabic number-to-words (tafqeet) for contracts, invoices and receipts"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Ibrahim Ismail" }]
 keywords = ["arabic", "tafqeet", "numbers", "i18n", "l10n", "invoices", "legal"]
