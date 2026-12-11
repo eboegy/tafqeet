@@ -9,7 +9,7 @@ description = "Arabic number-to-words (tafqeet) for contracts, invoices and rece
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Ibrahim Ismail", url = "https://github.com/eboegy" }]
+authors = [{ name = "Ibrahim Ismail" }]
 keywords = ["arabic", "tafqeet", "numbers", "i18n", "l10n", "invoices", "legal"]
 classifiers = [
   "Development Status :: 3 - Alpha",
